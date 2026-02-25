@@ -1,0 +1,14 @@
+/**
+* Theme Name: The Eat Well Plate
+* Theme URI: https://www.eatwellplate.com
+* Text Domain: theeatwellplate
+* License: GNU General Public License v2 or later
+* Description: A WordPress theme for the Eat Well Plate initiative.
+* Version: 1.0.0
+* Author: Team Pinaak
+* Author URI: https://pinaak.com
+*/
+
+.woocommerce #place_order,.woocommerce a.button,.woocommerce button.button,.woocommerce input.button{background-color:#25765f!important;color:#fff!important;border-radius:9999px;padding:14px 32px;font-weight:500;border:0;transition:all .3s ease}.woocommerce #place_order:hover,.woocommerce a.button:hover,.woocommerce button.button:hover,.woocommerce input.button:hover{background-color:#1f5e4c!important}.woocommerce-privacy-policy-text{background:#f9fafb;color:#374151;padding:16px;border-radius:12px;font-size:14px}.woocommerce input:focus,.woocommerce select:focus,.woocommerce textarea:focus{border-color:#25765f!important;box-shadow:0 0 0 2px rgba(37,118,95,.2)}.woocommerce a{color:#25765f}.woocommerce a:hover{color:#1f5e4c}.wc-block-components-sidebar-layout{display:flex;justify-content:center;flex-wrap:wrap;margin:0 auto 16px;position:relative}
+
+
